@@ -1,4 +1,4 @@
-![Dashboard Comercial](dashboard_preview.png
+![Dashboard Comercial](dashboard_preview.png)
 
 # 📊 Dashboard Comercial — Análise de Faturamento e Margem
 
